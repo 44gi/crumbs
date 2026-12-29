@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CRUMBS</title>
+<link rel="icon" href="data:,">
+<style>
+html,body{margin:0;height:100%;background:#07080a;color:#e7d9bd}
+body{display:grid;place-items:center}
+canvas{width:min(100vw,177.77778vh);height:min(56.25vw,100vh);outline:none;image-rendering:pixelated}
+#load{position:absolute;text-align:center;letter-spacing:.36em;font:16px monospace}
+progress{display:block;margin:1.6rem auto;width:14rem;height:4px;accent-color:#d4b783}
+</style>
+</head>
+<body>
+<canvas id="unity-canvas" width="1280" height="720" tabindex="0" aria-label="CRUMBS"></canvas>
+<div id="load">CRUMBS<progress max="1" value="0" aria-label="Loading"></progress></div>
+<script src="Build/CRUMBS-Web.loader.js"></script>
+<script>
+const canvas=document.querySelector('canvas'), loading=document.querySelector('#load');
+canvas.addEventListener('contextmenu',e=>e.preventDefault());
+createUnityInstance(canvas,{
+  dataUrl:"Build/CRUMBS-Web.data.unityweb",
+  frameworkUrl:"Build/CRUMBS-Web.framework.js.unityweb",
+  codeUrl:"Build/CRUMBS-Web.wasm.unityweb",
+  streamingAssetsUrl:"StreamingAssets",
+  companyName:"Jun Sasaki",
+  productName:"CRUMBS",
+  productVersion:"0.99.1",
+  autoSyncPersistentDataPath:true,
+  matchWebGLToCanvasSize:false
+},value=>loading.querySelector('progress').value=value).then(()=>{
+  loading.remove();
+  canvas.focus({preventScroll:true});
+}).catch(error=>{
+  console.error(error);
+  loading.textContent='読み込めませんでした / Failed to load';
+});
+</script>
+</body>
+</html>
