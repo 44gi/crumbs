@@ -16,18 +16,18 @@ progress{display:block;margin:1.6rem auto;width:14rem;height:4px;accent-color:#d
 <body>
 <canvas id="unity-canvas" width="1280" height="720" tabindex="0" aria-label="CRUMBS"></canvas>
 <div id="load">CRUMBS<progress max="1" value="0" aria-label="Loading"></progress></div>
-<script src="Build/CRUMBS-Web.loader.js?v=0.99.7"></script>
+<script src="Build/CRUMBS-Web.loader.js?v=0.99.11"></script>
 <script>
 const canvas=document.querySelector('canvas'), loading=document.querySelector('#load');
 canvas.addEventListener('contextmenu',e=>e.preventDefault());
 createUnityInstance(canvas,{
-  dataUrl:"Build/CRUMBS-Web.data.unityweb?v=0.99.7",
-  frameworkUrl:"Build/CRUMBS-Web.framework.js.unityweb?v=0.99.7",
-  codeUrl:"Build/CRUMBS-Web.wasm.unityweb?v=0.99.7",
+  dataUrl:"Build/CRUMBS-Web.data.unityweb?v=0.99.11",
+  frameworkUrl:"Build/CRUMBS-Web.framework.js.unityweb?v=0.99.11",
+  codeUrl:"Build/CRUMBS-Web.wasm.unityweb?v=0.99.11",
   streamingAssetsUrl:"StreamingAssets",
   companyName:"Jun Sasaki",
   productName:"CRUMBS",
-  productVersion:"0.99.7",
+  productVersion:"0.99.11",
   autoSyncPersistentDataPath:true,
   matchWebGLToCanvasSize:false
 },value=>loading.querySelector('progress').value=value).then(()=>{
