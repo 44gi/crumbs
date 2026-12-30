@@ -1,0 +1,19 @@
+{
+  "schema": 2,
+  "walkPercent": 96,
+  "restPerMinute": 0,
+  "flatPer100": 0,
+  "downhillPer100": 0,
+  "gentlePer10": 14,
+  "steepPer10": 22,
+  "scramblePer10": 34,
+  "waterPer100": 10,
+  "sprintPer100": 30,
+  "mealRecovery": 100,
+  "mealCost": 36,
+  "crumbCost": 3,
+  "mealSeconds": 1.5,
+  "hitDamage": 12.5,
+  "mushroomChance": 45,
+  "witchMetres": 3000
+}
