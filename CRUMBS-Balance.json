@@ -17,6 +17,5 @@
   "hitDamage": 12.5,
   "mushroomChance": 45,
   "fruitRecovery": 0,
-  "houseMetres": 600,
-  "witchMetresPerLevel": 400
+  "houseMetres": 600
 }
