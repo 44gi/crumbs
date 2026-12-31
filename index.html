@@ -31,18 +31,18 @@ const balanceFile=(async()=>{
   }finally{clearTimeout(expiry);}
 })();
 </script>
-<script src="Build/CRUMBS-Web.loader.js?v=0.99.14"></script>
+<script src="Build/CRUMBS-Web.loader.js?v=0.99.22"></script>
 <script>
 const canvas=document.querySelector('canvas'), loading=document.querySelector('#load');
 canvas.addEventListener('contextmenu',e=>e.preventDefault());
 balanceFile.then(()=>createUnityInstance(canvas,{
-  dataUrl:"Build/CRUMBS-Web.data.unityweb?v=0.99.14",
-  frameworkUrl:"Build/CRUMBS-Web.framework.js.unityweb?v=0.99.14",
-  codeUrl:"Build/CRUMBS-Web.wasm.unityweb?v=0.99.14",
+  dataUrl:"Build/CRUMBS-Web.data.unityweb?v=0.99.22",
+  frameworkUrl:"Build/CRUMBS-Web.framework.js.unityweb?v=0.99.22",
+  codeUrl:"Build/CRUMBS-Web.wasm.unityweb?v=0.99.22",
   streamingAssetsUrl:"StreamingAssets",
   companyName:"Jun Sasaki",
   productName:"CRUMBS",
-  productVersion:"0.99.14",
+  productVersion:"0.99.22",
   autoSyncPersistentDataPath:true,
   matchWebGLToCanvasSize:false
 },value=>loading.querySelector('progress').value=value)).then(()=>{
